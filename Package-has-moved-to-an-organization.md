@@ -2,7 +2,9 @@ The `Drakirus/go-flutter-desktop-embedder` package has moved to `go-flutter-desk
 
 Together with the move, some breaking changes were made. To avoid breaking existing usage of the package, the last compatible version has been forked back to `Drakirus/go-flutter-desktop-embedder`. That fork now prints a warning message to standard output and will not be receiving any updates. To continue using go-flutter, updating is necessary.
 
-Updating is simple! Change any import path from `github.com/Drakirus/go-flutter-desktop-embedder` to `github.com/go-flutter-desktop/go-flutter`. Rename use of the package `gutter` to `flutter`. For example:
+Updating is simple!
+1. Change any import path from `github.com/Drakirus/go-flutter-desktop-embedder` to `github.com/go-flutter-desktop/go-flutter`.
+2. Rename use of the package `gutter` to `flutter`. For example:
 
 ```go
 gutter.ProjectAssetPath( ... )
