@@ -20,4 +20,4 @@ That's it!
 
 If you used the embedder package directly (that package was previously located at `github.com/Drakirus/go-flutter-desktop-embedder/flutter`), then you will likely need to make more changes. Please check out the new documentation for it at https://godoc.org/github.com/go-flutter-desktop/go-flutter/embedder
 
-Many thanks to Drakirus for creating go-flutter!
+Many thanks to [Drakirus](https://github.com/Drakirus) for creating go-flutter!
