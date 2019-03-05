@@ -27,5 +27,5 @@ Or use your own implementation. Where before it called glfwWindow.SetIcon with a
 Then change the option:
 ```diff
 - flutter.OptionWindowInitializer(setIcon),
-+ flutter.OptionWindowIcon(iconProvider),
++ flutter.WindowIcon(iconProvider),
 ```
