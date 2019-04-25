@@ -1,4 +1,4 @@
-Download example.zip: https://github.com/go-flutter-desktop/go-flutter/releases/download/v0.12.0/example.zip
+Download example.zip: https://github.com/go-flutter-desktop/go-flutter/releases/download/v0.12.0/example.zip  
 And extract the zip
 
 # Linux
