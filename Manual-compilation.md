@@ -1,5 +1,8 @@
+Compilation without hover.
+
 Download example.zip: https://github.com/go-flutter-desktop/go-flutter/releases/download/v0.12.0/example.zip  
-And extract the zip
+And extract the zip  
+This [patch](https://github.com/go-flutter-desktop/hover/commit/cd01714c57e728b7ca2f21427752a0d0c987ada0) might be necessary to apply to the engineDownloader.go file
 
 # Linux
 <h4>From binaries</h4>
