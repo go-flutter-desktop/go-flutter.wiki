@@ -1,4 +1,5 @@
 Download example.zip: https://github.com/go-flutter-desktop/go-flutter/releases/download/v0.12.0/example.zip
+And extract the zip
 
 # Linux
 <h4>From binaries</h4>
@@ -10,10 +11,6 @@ Go read first: [go-gl/glfw](https://github.com/go-gl/glfw/)
 
 
 ```bash
-# Clone
-git clone https://github.com/go-flutter-desktop/go-flutter.git
-cd go-flutter
-
 # Build the flutter simpleDemo project
 cd example/simpleDemo/
 cd flutter_project/demo/
@@ -47,10 +44,6 @@ Go read first: [go-gl/glfw](https://github.com/go-gl/glfw/)
 
 
 ```bash
-# Clone
-git clone https://github.com/go-flutter-desktop/go-flutter.git
-cd go-flutter
-
 # Build the flutter simpleDemo project
 cd example/simpleDemo/
 cd flutter_project/demo/
@@ -87,10 +80,6 @@ Go read first: [go-gl/glfw](https://github.com/go-gl/glfw/)
 
 
 ```bash
-# Clone
-git clone https://github.com/go-flutter-desktop/go-flutter.git
-cd go-flutter
-
 # Build the flutter simpleDemo project
 cd example/simpleDemo/
 cd flutter_project/demo/
