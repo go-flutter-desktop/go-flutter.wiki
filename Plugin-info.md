@@ -16,10 +16,12 @@ import (
 )
 
 var options = []flutter.Option{
+	flutter.WindowInitialDimensions(800, 600),
 	flutter.AddPlugin(&path_provider.PathProviderPlugin{
 		VendorName:      "myOrganizationOrUsername",
 		ApplicationName: "myApplicationName",
 	}),
+	// flutter.AddPlugin(&someOtherPlugin),
 }
 ```
 
