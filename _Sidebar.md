@@ -1,1 +1,2 @@
-![go-flutter mascot](https://github.com/go-flutter-desktop/go-flutter/blob/master/mascot.png)
+# Deprecated API notes
+[OptionWindowInitializer](https://github.com/go-flutter-desktop/go-flutter/wiki/OptionWindowInitializer-deprecated)
