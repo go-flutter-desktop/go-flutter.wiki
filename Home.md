@@ -1,6 +1,6 @@
 This wiki is primarily aimed at engineers wanting further in-depth information about go-flutter.
 
-If you are new to go-flutter, then you will find more general information on the project, including samples, on our core repo [go-flutter-desktop/go-flutter](https://github.com/go-flutter-desktop/go-flutter).
+If you are new to go-flutter, then you will find more general information on the project, including samples, on our core repo [go-flutter-desktop/go-flutter](https://github.com/go-flutter-desktop/go-flutter#go-flutter---a-package-that-brings-flutter-to-the-desktop).
 
 ---
 
