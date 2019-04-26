@@ -21,7 +21,7 @@ var options = []flutter.Option{
 		VendorName:      "myOrganizationOrUsername",
 		ApplicationName: "myApplicationName",
 	}),
-	// flutter.AddPlugin(&someOtherPlugin),
+	// flutter.AddPlugin(&SomeOtherPlugin),
 }
 ```
 
