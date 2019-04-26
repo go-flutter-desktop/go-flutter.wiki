@@ -4,9 +4,6 @@ Download example.zip: https://github.com/go-flutter-desktop/go-flutter/releases/
 And extract the zip  
 
 # Linux
-<h4>From binaries</h4>
-Check out the <a href="https://github.com/go-flutter-desktop/go-flutter/releases">Release</a> page for prebuilt versions.
-
 <h4>From source</h4>
 
 Go read first: [go-gl/glfw](https://github.com/go-gl/glfw/)  
@@ -36,10 +33,6 @@ go build main.go
 ```
 
 # Windows
-
-<h4>From binaries</h4>
-Check out the <a href="https://github.com/go-flutter-desktop/go-flutter/releases">Release</a> page for prebuilt versions.
-
 <h4>From source</h4>
 
 Go read first: [go-gl/glfw](https://github.com/go-gl/glfw/)  
@@ -72,9 +65,6 @@ go build main.go
 </details>
 
 # MacOS
-
-<h4>From binaries</h4>
-Check out the <a href="https://github.com/go-flutter-desktop/go-flutter/releases">Release</a> page for prebuilt versions.
 
 <h4>From source</h4>
 
