@@ -27,6 +27,6 @@ var options = []flutter.Option{
 
 ### Implement a plugin
 
-If you want to implement a plugin make sure to read an existing implementation: [path_provider](https://github.com/go-flutter-desktop/plugins/blob/master/path_provider/plugin.go) is a good example.
+If you want to implement a plugin make sure to read an existing implementation, [path_provider](https://github.com/go-flutter-desktop/plugins/blob/master/path_provider/plugin.go) is a good example.
 
 For more information, read the GoDoc: [here](https://godoc.org/github.com/go-flutter-desktop/go-flutter#Plugin) and [here](https://godoc.org/github.com/go-flutter-desktop/go-flutter/plugin).
