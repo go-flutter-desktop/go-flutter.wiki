@@ -1,1 +1,16 @@
-Welcome to the go-flutter wiki!
+This wiki is primarily aimed at engineers wanting further in-depth information about go-flutter.
+
+If you are new to go-flutter, then you will find more general information on the project, including samples, on our core repo [go-flutter-desktop/go-flutter](https://github.com/go-flutter-desktop/go-flutter).
+
+---
+
+The project is spited into 4 repertories:
+-  [go-flutter](https://github.com/go-flutter-desktop/go-flutter), the core library that implement the low level [Flutter Engine](https://github.com/flutter/flutter/wiki/Custom-Flutter-Engine-Embedders) API.
+- [plugins](https://github.com/go-flutter-desktop/plugins), go-flutter implementations for popular Flutter plugins.
+- [hover](https://github.com/go-flutter-desktop/hover), a simple build tool to create go-flutter applications.
+- [examples](https://github.com/go-flutter-desktop/examples), examples of go-flutter applications.
+
+
+
+## Index of notable sections:
+- How to compile and use go-flutter without hover: [Manual compilation](https://github.com/go-flutter-desktop/go-flutter/wiki/Manual-compilation)
