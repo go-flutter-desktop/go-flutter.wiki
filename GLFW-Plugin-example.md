@@ -1,5 +1,5 @@
 The dart code cannot control the [`glfw.Window`](https://godoc.org/github.com/go-gl/glfw/v3.2/glfw#Window) size, position, ...  
-To gain control over the `glfw.Window` you need to build your own plugin in order to access the underlying API, please read [wiki plugin info](https://github.com/go-flutter-desktop/go-flutter/wiki/Plugin-info).
+To gain control over the `glfw.Window` we need to build your own plugin in order to access the underlying API, please read the wiki: [plugin info](https://github.com/go-flutter-desktop/go-flutter/wiki/Plugin-info).
 
 ## Example
 In this example, we answer the issue [#126](https://github.com/go-flutter-desktop/go-flutter/issues/126), _How to make the window as not resizable_.
