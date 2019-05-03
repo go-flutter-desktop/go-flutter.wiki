@@ -13,7 +13,7 @@ The project is spited into 4 repertories:
 
 
 ## Index of notable sections:
-- How to compile and use go-flutter without hover: [Manual compilation](https://github.com/go-flutter-desktop/go-flutter/wiki/Manual-compilation)
+- How to compile and use go-flutter without hover: [Manual compilation](https://github.com/go-flutter-desktop/go-flutter/wiki/Manual-install-and-usage)
 - How to add/build plugins: [Plugin info](https://github.com/go-flutter-desktop/go-flutter/wiki/Plugin-info)
 - How to tweak with the application window: [
 GLFW plugin example](https://github.com/go-flutter-desktop/go-flutter/wiki/GLFW-Plugin-example)
