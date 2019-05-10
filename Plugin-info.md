@@ -1,5 +1,5 @@
 go-flutter exposes the flutter's [platform-channels](https://flutter.dev/docs/development/platform-integration/platform-channels) allowing you to write platform-specific code.  
-Plugins development is where this project shine, with the power of Golang we only have to write multi-platform plugin once.
+Plugins development is where this project shine, with the power of Golang we only have to write plugin once.
 
 ### Add plugins to your application
 To add plugin you need to use [AddPlugin](https://godoc.org/github.com/go-flutter-desktop/go-flutter#AddPlugin)
