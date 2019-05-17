@@ -26,6 +26,8 @@ var options = []flutter.Option{
 ```
 [hover](https://github.com/go-flutter-desktop/hover) will fetch the plugin, when building/running the app.
 
+---
+
 ### Implement a plugin
 
 If you want to implement a plugin make sure to read an existing implementation, [path_provider](https://github.com/go-flutter-desktop/plugins/blob/master/path_provider/plugin.go) is a good example.
