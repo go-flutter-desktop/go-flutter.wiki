@@ -46,7 +46,7 @@ func (p *WindowNotResizable) InitPluginGLFW(window *glfw.Window) error {
 In this example, we answer the issue [#137](https://github.com/go-flutter-desktop/go-flutter/issues/137), _How to support borderless windows_.
 
 The go-flutter package takes care of instantiating the GLFW window context and flutter engine.
-To make the windows borderless we need to set one special flag before the GLFW window context is created [go-gl/glfw docs](https://godoc.org/github.com/go-gl/glfw/v3.2/glfw#WindowHint). Therefore the use of a [PluginGLFW](https://godoc.org/github.com/go-flutter-desktop/go-flutter#PluginGLFW) won't allow us to control whether the window has borderless or not, it's already too late.
+To make the windows borderless we need to set one special flag before the GLFW window context is created [go-gl/glfw docs](https://godoc.org/github.com/go-gl/glfw/v3.2/glfw#WindowHint). Therefore the use of a [PluginGLFW](https://godoc.org/github.com/go-flutter-desktop/go-flutter#PluginGLFW) won't allow us to control whether the window has borderless or not, it's already too late.  
 When using regular [Plugin](https://godoc.org/github.com/go-flutter-desktop/go-flutter#Plugin), the `InitPlugin` function is called **before** creating the GLFW window. (In opposition of [PluginGLFW](https://godoc.org/github.com/go-flutter-desktop/go-flutter#PluginGLFW) which is call after the windows is created)
 We can use this trick to set custom flags (called [`Hint`](https://godoc.org/github.com/go-gl/glfw/v3.2/glfw#Hint)) before the the GLFW window context is created.
 
