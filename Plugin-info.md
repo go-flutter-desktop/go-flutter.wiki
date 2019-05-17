@@ -49,7 +49,7 @@ require (
 replace github.com/go-flutter-desktop/plugins/not-exist => /home/drakirus/lab/go/src/github.com/go-flutter-desktop/plugins/shared_preferences
 ```
 `desktop/cmd/options.go`
-```
+```go
 package main
 
 import (
