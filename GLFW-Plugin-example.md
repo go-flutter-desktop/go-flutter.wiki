@@ -28,6 +28,7 @@ var options = []flutter.Option{
 
 type WindowNotResizable struct{}
 
+var _ flutter.Plugin = &WindowNotResizable{}     // compile-time type check
 var _ flutter.PluginGLFW = &WindowNotResizable{} // compile-time type check
 // WindowNotResizable struct must implement InitPlugin and InitPluginGLFW
 
