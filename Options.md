@@ -1,0 +1,20 @@
+**go-flutter** comes with a set of options. [Option](https://godoc.org/github.com/go-flutter-desktop/go-flutter#Option)s are used to customize **go-flutter**.
+
+Here is a list of all the Option you can use:
+```go
+var options = []flutter.Option{
+	flutter.WindowInitialDimensions(800, 600),
+	flutter.WindowDimensionLimits(300, 300, 900, 900),
+	flutter.WindowMode(flutter.WindowModeBorderless),
+
+	// flutter.WindowIcon(iconProvider), // just use github.com/go-flutter-desktop/hover
+	// flutter.AddPlugin(&PluginXX{}), // github.com/go-flutter-desktop/plugins
+
+	flutter.ForcePixelRatio(1.5),
+	flutter.OptionKeyboardLayout(flutter.KeyboardQwertyLayout),
+	flutter.OptionVMArguments([]string{"--disable-dart-asserts", "--disable-observatory"}), // release mode flag, !overwritten by hover!
+
+	flutter.PopBehavior(flutter.PopBehaviorClose), // on key escape closes the app
+}
+```
+If you want more information on available Constants read the [goDoc](https://godoc.org/github.com/go-flutter-desktop/go-flutter#pkg-constants)
