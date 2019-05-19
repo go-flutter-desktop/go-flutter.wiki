@@ -1,6 +1,7 @@
 # Wiki
 - [Home](https://github.com/go-flutter-desktop/go-flutter/wiki)
 - [Manual compilation](https://github.com/go-flutter-desktop/go-flutter/wiki/Manual-install-and-usage)
+- [List of Options](https://github.com/go-flutter-desktop/go-flutter/wiki/Options)
 ### Writing Plugins
 - [Plugin info](https://github.com/go-flutter-desktop/go-flutter/wiki/Plugin-info)
 - [GLFW plugin example](https://github.com/go-flutter-desktop/go-flutter/wiki/GLFW-Plugin-example)
