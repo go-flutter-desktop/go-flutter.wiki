@@ -10,7 +10,7 @@ var options = []flutter.Option{
 	// flutter.WindowIcon(iconProvider), // just use github.com/go-flutter-desktop/hover
 	// flutter.AddPlugin(&PluginXX{}), // github.com/go-flutter-desktop/plugins
 
-	flutter.ForcePixelRatio(1.5),
+	flutter.ForcePixelRatio(1.5), // Setting this option is not advised. 
 	flutter.OptionKeyboardLayout(flutter.KeyboardQwertyLayout),
 	flutter.OptionVMArguments([]string{"--disable-dart-asserts", "--disable-observatory"}), // release mode flag, !overwritten by hover!
 
