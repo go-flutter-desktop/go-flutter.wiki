@@ -46,9 +46,9 @@ go 1.12
 
 require (
 	github.com/go-flutter-desktop/go-flutter v0.16.0
-	github.com/go-flutter-desktop/plugins/not-exist v0.1.0
+	github.com/go-flutter-desktop/plugins/not-on-remote v0.1.0
 )
-replace github.com/go-flutter-desktop/plugins/not-exist => /home/drakirus/lab/go/src/github.com/go-flutter-desktop/plugins/shared_preferences
+replace github.com/go-flutter-desktop/plugins/not-exist => /home/drakirus/lab/go/src/github.com/go-flutter-desktop/plugins/not-on-remote
 ```
 `desktop/cmd/options.go`
 ```go
@@ -56,14 +56,11 @@ package main
 
 import (
 	"github.com/go-flutter-desktop/go-flutter"
-	"github.com/go-flutter-desktop/plugins/not-exist"
+	"github.com/go-flutter-desktop/plugins/not-on-remote"
 )
 
 var options = []flutter.Option{
-	flutter.AddPlugin(&shared_preferences.SharedPreferencesPlugin{
-		VendorName:      "myOrganizationOrUsername",
-		ApplicationName: "myApplicationName",
-	}),
+	flutter.AddPlugin(&not-on-remote.MyPlugin{}),
 	// ...
 }
 ```
