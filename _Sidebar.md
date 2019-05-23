@@ -4,7 +4,7 @@
 - [List of Options](https://github.com/go-flutter-desktop/go-flutter/wiki/Options)
 ### Writing Plugins
 - [Plugin info](https://github.com/go-flutter-desktop/go-flutter/wiki/Plugin-info)
-- [Implement-a-plugin](https://github.com/go-flutter-desktop/go-flutter/wiki/Implement-a-plugin)
+- [Implement your Plugin](https://github.com/go-flutter-desktop/go-flutter/wiki/Implement-a-plugin)
 - [GLFW plugin example](https://github.com/go-flutter-desktop/go-flutter/wiki/GLFW-Plugin-example)
 ### Deprecated API notes
 - [OptionWindowInitializer](https://github.com/go-flutter-desktop/go-flutter/wiki/OptionWindowInitializer-deprecated)
