@@ -184,7 +184,7 @@ flutter: 00:00 +1: All tests passed!
 go-flutter: closing application
 app 'guide_plugin' exited.
 ```
-
+YaY :confetti_ball: 
 
 
 ## Wanting more?
