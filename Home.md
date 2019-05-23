@@ -7,6 +7,7 @@ If you are new to go-flutter, then you will find more general information on the
 The project is spited into 4 repertories:
 -  [go-flutter](https://github.com/go-flutter-desktop/go-flutter), the core library that implement the low level [Flutter Engine](https://github.com/flutter/flutter/wiki/Custom-Flutter-Engine-Embedders) API.
 - [plugins](https://github.com/go-flutter-desktop/plugins), go-flutter implementations for popular Flutter plugins.
+- [Implement your Plugin](https://github.com/go-flutter-desktop/go-flutter/wiki/Implement-a-plugin), a guide for plugin writers. Same example as the [Android/iOS one](https://flutter.dev/docs/development/platform-integration/platform-channels#step-2-create-the-flutter-platform-client).
 - [hover](https://github.com/go-flutter-desktop/hover), a simple build tool to create go-flutter applications.
 - [examples](https://github.com/go-flutter-desktop/examples), examples of go-flutter applications.
 
