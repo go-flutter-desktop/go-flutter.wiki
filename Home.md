@@ -16,6 +16,6 @@ The project is spited into 4 repertories:
 - How to compile and use go-flutter without hover: [Manual compilation](https://github.com/go-flutter-desktop/go-flutter/wiki/Manual-install-and-usage)
 - List of [Options](https://github.com/go-flutter-desktop/go-flutter/wiki/Options) you can use
 - How to add existing plugins: [Plugin info](https://github.com/go-flutter-desktop/go-flutter/wiki/Plugin-info)
-- How to [Implement your Plugin](https://github.com/go-flutter-desktop/go-flutter/wiki/Implement-a-plugin), a guide for plugin writers. Same example as the [Android/iOS one](https://flutter.dev/docs/development/platform-integration/platform-channels#step-2-create-the-flutter-platform-client).
+- How to [Implement your Plugin](https://github.com/go-flutter-desktop/go-flutter/wiki/Implement-a-plugin), a guide for plugin writers. __(Same example as the [Android/iOS one](https://flutter.dev/docs/development/platform-integration/platform-channels#step-2-create-the-flutter-platform-client).)__
 - How to tweak the application window: [
 GLFW plugin example](https://github.com/go-flutter-desktop/go-flutter/wiki/GLFW-Plugin-example)
