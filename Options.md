@@ -1,4 +1,5 @@
-**go-flutter** comes with a set of options. [Option](https://godoc.org/github.com/go-flutter-desktop/go-flutter#Option)s are used to customize **go-flutter**.
+**go-flutter** comes with a set of options.  
+[Options](https://godoc.org/github.com/go-flutter-desktop/go-flutter#Option) are used to customize the **go-flutter** behavior.
 
 Here is a list of all the Option you can use:
 ```go
