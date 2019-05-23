@@ -1,12 +1,13 @@
-go-flutter exposes the flutter's [platform-channels](https://flutter.dev/docs/development/platform-integration/platform-channels) allowing you to write platform-specific code.  
+**go-flutter** exposes the flutter's [platform-channels](https://flutter.dev/docs/development/platform-integration/platform-channels) allowing you to write platform-specific code.  
 Plugins development is where this project shine, with the power of Golang we only have to write plugin once.
 
-### Add plugins to your application
-To add plugin you need to use [AddPlugin](https://godoc.org/github.com/go-flutter-desktop/go-flutter#AddPlugin)
+Some popular plugins are already implemented over at [github.com/go-flutter-desktop/plugins](https://github.com/go-flutter-desktop/plugins).
+If you have implemented a plugin that you would like to share, feel free to open a PR on the plugins repository!
 
-If you are using [hover](https://github.com/go-flutter-desktop/hover) edit `desktop/cmd/options.go`.  
+### How to add plugins to your application
+To add plugin you need to use [AddPlugin](https://godoc.org/github.com/go-flutter-desktop/go-flutter#AddPlugin) option. Using [hover](https://github.com/go-flutter-desktop/hover) the file to edit is `desktop/cmd/options.go`.  
 
-Example:
+Adding `path_provider` to your hover app:
 ```go
 package main
 
@@ -25,42 +26,3 @@ var options = []flutter.Option{
 }
 ```
 [hover](https://github.com/go-flutter-desktop/hover) will fetch the plugin, when building/running the app.
-
----
-
-### Implement a plugin
-
-If you want to implement a plugin make sure to read an existing implementation, [path_provider](https://github.com/go-flutter-desktop/plugins/blob/master/path_provider/plugin.go) is a good example.
-
-For more information, read the GoDoc: [here](https://godoc.org/github.com/go-flutter-desktop/go-flutter#Plugin) and [here](https://godoc.org/github.com/go-flutter-desktop/go-flutter/plugin).
-
-##### Tips
-[Hover](https://github.com/go-flutter-desktop/hover) uses the Go modules, so If you want to add your plugin to `desktop/cmd/options.go`, you can fake a plugin name by using the [`replace`](https://github.com/golang/go/wiki/Modules#when-should-i-use-the-replace-directive) directive in `go.mod`.
-
-Example:
-`go.mod` file
-```
-module github.com/go-flutter-desktop/examples/helllo/desktop
-
-go 1.12
-
-require (
-	github.com/go-flutter-desktop/go-flutter v0.16.0
-	github.com/go-flutter-desktop/plugins/not-on-remote v0.1.0
-)
-replace github.com/go-flutter-desktop/plugins/not-exist => /home/drakirus/lab/go/src/github.com/go-flutter-desktop/plugins/not-on-remote
-```
-`desktop/cmd/options.go`
-```go
-package main
-
-import (
-	"github.com/go-flutter-desktop/go-flutter"
-	"github.com/go-flutter-desktop/plugins/not-on-remote"
-)
-
-var options = []flutter.Option{
-	flutter.AddPlugin(&not-on-remote.MyPlugin{}),
-	// ...
-}
-```
