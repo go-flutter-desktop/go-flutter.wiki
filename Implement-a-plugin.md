@@ -121,8 +121,8 @@ Your plugin is DONE!
 
 First, read the [Plugin info](https://github.com/go-flutter-desktop/go-flutter/wiki/Plugin-info) wiki section.  
 Assuming you are using `hover`, and you have initialized `hover` in your Flutter project, edit the option.go file and add your local plugin.
-<details>
-<summary>Our option.go file is looking like this (Clickable)</summary>
+
+Our option.go file is looking like this:
 
 ```go
 // File: desktop/cmd/options.go
@@ -140,7 +140,6 @@ var options = []flutter.Option{
 }
 
 ```
-</details>
 
 #### Step 4: Reference your remote plugin as a local one
 
