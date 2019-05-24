@@ -52,6 +52,7 @@ import (
 	"github.com/go-flutter-desktop/go-flutter/plugin"
 )
 
+//  Make sure to use the same channel name as was used on the Flutter client side.
 const channelName = "samples.flutter.dev/battery"
 
 // MyBatteryPlugin demonstrates how to call a platform-specific API to retrieve
@@ -64,14 +65,15 @@ type MyBatteryPlugin struct{}
 var _ flutter.Plugin = &MyBatteryPlugin{} // compile-time type check
 
 // InitPlugin creates a MethodChannel and set a HandleFunc to the
-// MethodChannel through the HandleFunc method.
+// shared 'getBatteryLevel' method.
 // https://godoc.org/github.com/go-flutter-desktop/go-flutter/plugin#MethodChannel
 //
 // The plugin is using a MethodChannel through the StandardMethodCodec.
+//
 // You can also use the more basic BasicMessageChannel, which supports basic,
-// asynchronous message passing using a custom message codec. You can also use
-// the specialized BinaryCodec, StringCodec, and JSONMessageCodec struct, or
-// create your own codec.
+// asynchronous message passing using a custom message codec. 
+// You can also use the specialized BinaryCodec, StringCodec, and JSONMessageCodec 
+// struct, or create your own codec.
 //
 // The JSONMessageCodec was deliberately left out because in Go its better to
 // decode directly to known structs.
@@ -85,7 +87,7 @@ func (p *MyBatteryPlugin) InitPlugin(messenger plugin.BinaryMessenger) error {
 // the dart code.
 // The function returns a fake battery level, without raising an error.
 //
-// Supported return types are described in a table:
+// Supported return types of StandardMethodCodec codec are described in a table:
 // https://godoc.org/github.com/go-flutter-desktop/go-flutter/plugin#StandardMessageCodec
 func handleGetBatteryLevel(arguments interface{}) (reply interface{}, err error) {
 	batteryLevel := int32(55) // Your platform-specific API
