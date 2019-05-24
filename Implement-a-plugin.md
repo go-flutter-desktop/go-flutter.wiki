@@ -186,7 +186,8 @@ flutter: 00:00 +1: All tests passed!
 go-flutter: closing application
 app 'guide_plugin' exited.
 ```
-YaY :confetti_ball: 
+:confetti_ball: YaY :confetti_ball:  
+We can now publish the platform-specific Go code as a remote Go module.
 
 
 ## Wanting more?
