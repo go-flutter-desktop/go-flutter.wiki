@@ -104,8 +104,8 @@ Next to the above `main.go` file, generate the `go.mod` and `go.sum` files
 using:
 ```sh
 export GO111MODULE=on                                           # enable go modules
-go mod init github.com/go-flutter-desktop/plugins/flutterGuide  # creating the go.mod
-go mod tidy                                                     # adds missing modules
+go mod init github.com/go-flutter-desktop/plugins/flutterGuide  # create the go.mod
+go mod tidy                                                     # add missing modules
 
 ```
 Outputs:
