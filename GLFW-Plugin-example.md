@@ -3,7 +3,7 @@ To gain control over the `glfw.Window` we need to build your own plugin in order
 
 ## Examples
 ### Case study #1
-In this example, we answer the issue [#126](https://github.com/go-flutter-desktop/go-flutter/issues/126), _How to make the window as not resizable_.
+In this example, we answer the issue [#126](https://github.com/go-flutter-desktop/go-flutter/issues/126), _How to make the window not resizable_.
 
 To make the window not resizable for the entire lifetime of the application, there is no need to use the [dart](https://flutter.dev/docs/development/platform-integration/platform-channels) and [Golang](https://godoc.org/github.com/go-flutter-desktop/go-flutter/plugin) platform-channels (one time call, no communication needed).
 
