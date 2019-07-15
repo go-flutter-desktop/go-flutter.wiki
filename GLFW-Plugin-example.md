@@ -8,7 +8,7 @@ In this example, we answer the issue [#126](https://github.com/go-flutter-deskto
 To make the window not resizable for the entire lifetime of the application, there is no need to use the [dart](https://flutter.dev/docs/development/platform-integration/platform-channels) and [Golang](https://godoc.org/github.com/go-flutter-desktop/go-flutter/plugin) platform-channels (one time call, no communication needed).
 
 Using hover the file to edit is `desktop/cmd/options.go`.
-By creating a custom [GLFW Plugin](https://godoc.org/github.com/go-flutter-desktop/go-flutter#PluginGLFW), we gain access to the [`glfw.Window`](https://godoc.org/github.com/go-gl/glfw/v3.2/glfw#Window) interface. Having access to the glfw.Window interface allows users to customize the window to our needs. 
+By creating a custom [GLFW Plugin](https://godoc.org/github.com/go-flutter-desktop/go-flutter#PluginGLFW), we gain access to the [`glfw.Window`](https://godoc.org/github.com/go-gl/glfw/v3.2/glfw#Window) interface. Having access to the glfw.Window interface allows users to customize the window to their needs. 
 
 Source code:
 ```go
