@@ -9,7 +9,7 @@ var options = []flutter.Option{
 	flutter.WindowDimensionLimits(300, 300, 900, 900),
 	flutter.WindowMode(flutter.WindowModeBorderless),
 
-	// flutter.WindowIcon(iconProvider), // just use github.com/go-flutter-desktop/hover
+	// flutter.WindowIcon(iconProvider), // !overwritten by hover!
 	// flutter.AddPlugin(&PluginXX{}), // github.com/go-flutter-desktop/plugins
 
 	flutter.ForcePixelRatio(1.5), // Setting this option is not advised. 
