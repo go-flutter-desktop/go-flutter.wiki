@@ -41,11 +41,11 @@ void main() {
 #### Step 2: Add an platform-specific implementation using Golang
 
 The following code implementation the Golang platform channels.  
-The package name chosen is `flutterGuide`, making the Plugin available by accessing
-`&flutterGuide.MyBatteryPlugin{}`
+The package name chosen is `go_plugin_example`, making the Plugin available by accessing
+`&go_plugin_example.MyBatteryPlugin{}`
 ```go
 // File: main.go
-package flutterGuide
+package go_plugin_example
 
 import (
 	flutter "github.com/go-flutter-desktop/go-flutter"
@@ -103,15 +103,17 @@ Before adding this plugin to **go-flutter**, we need to setup few requirements:
 Next to the above `main.go` file, generate the `go.mod` and `go.sum` files
 using:
 ```sh
-export GO111MODULE=on                                           # enable go modules
-go mod init github.com/go-flutter-desktop/plugins/flutterGuide  # create the go.mod
-go mod tidy                                                     # add missing modules
-
+# enable go modules
+export GO111MODULE=on                                           
+# create the go.mod
+go mod init github.com/go-flutter-desktop/plugins/go-plugin-example/battery
+# add missing modules
+go mod tidy                                                     
 ```
 Outputs:
 ```
 // File: Generated go.mod
-module github.com/go-flutter-desktop/plugins/flutterGuide
+module github.com/go-flutter-desktop/plugins/go-plugin-example/battery
 
 go 1.12
 
@@ -132,13 +134,14 @@ package main
 
 import (
 	"github.com/go-flutter-desktop/go-flutter"
-	"github.com/go-flutter-desktop/plugins/flutterGuide" // <- url set in `go mod init 'url'`
+	// url set in `go mod init 'url'`
+	"github.com/go-flutter-desktop/plugins/go-plugin-example/battery"
 )
 
 var options = []flutter.Option{
-	flutter.AddPlugin(&flutterGuide.MyBatteryPlugin{}), // our plugin
 	flutter.WindowInitialDimensions(200, 200),
 	flutter.PopBehavior(flutter.PopBehaviorClose), // on SystemNavigator.pop() closes the app
+	flutter.AddPlugin(&go_plugin_example.MyBatteryPlugin{}), // our plugin
 }
 
 ```
@@ -147,14 +150,13 @@ var options = []flutter.Option{
 
 To fetch the dependency, [hover](https://github.com/go-flutter-desktop/hover)
 uses the `go.mod` located under the `desktop/` directory of your Flutter project.  
-Since there is no go module available at the [github.com/go-flutter-desktop/plugins/flutterGuide](github.com/go-flutter-desktop/plugins/flutterGuide) url.  
+Since there is no go module available at the [github.com/go-flutter-desktop/plugins/go-plugin-example/battery](github.com/go-flutter-desktop/plugins/go-plugin-example/battery) url.  
 Our build will fail.
 
 ```sh
 $ hover run
-go: github.com/go-flutter-desktop/plugins/flutterGuide@v0.1.0: unknown revision flutterGuide/v0.1.0
+go: github.com/go-flutter-desktop/plugins/go-plugin-example/battery@v0.1.0: unknown revision go-plugin-example/v0.1.0
 go: error loading module requirements
-Go get -u github.com/go-flutter-desktop/go-flutter failed: exit status 1
 ```
 
 To test before publishing, we can use the [`replace`](https://github.com/golang/go/wiki/Modules#when-should-i-use-the-replace-directive)
@@ -162,19 +164,19 @@ directive in `/desktop/go.mod`.
 Our `go.mod` file now looks something like this:
 ```
 // File ./desktop/go.mod
-module github.com/go-flutter-desktop/examples/pointer_demo/desktop
+module github.com/go-flutter-desktop/examples/plugin_tutorial/desktop
 
 go 1.12
 
 require (
 	github.com/go-flutter-desktop/go-flutter vX.XX.X
-	github.com/go-flutter-desktop/plugins/flutterGuide v0.1.0
+	github.com/go-flutter-desktop/plugins/go-plugin-example/battery v0.1.0
 )
 
-replace github.com/go-flutter-desktop/plugins/flutterGuide => /home/drakirus/lab/go/src/lab/flutterGuide
+replace github.com/go-flutter-desktop/plugins/go-plugin-example/battery => ../go-plugin-example/battery
 ```
 
-Go wont try to fetch MyBatteryPlugin at the [github.com/go-flutter-desktop/plugins/flutterGuide](github.com/go-flutter-desktop/plugins/flutterGuide) VCS url, instead it will use one located on your file filesystem.
+Go wont try to fetch MyBatteryPlugin at the [github.com/go-flutter-desktop/plugins/go-plugin-example/battery](github.com/go-flutter-desktop/plugins/go-plugin-example/battery) VCS url, instead it will use one located on your file filesystem.
 > The new import path from the replace directive is used without needing to update the import paths in the actual source code.
 
 ```sh
