@@ -135,13 +135,13 @@ package main
 import (
 	"github.com/go-flutter-desktop/go-flutter"
 	// url set in `go mod init 'url'`
-	"github.com/go-flutter-desktop/plugins/go-plugin-example/battery"
+	  battery "github.com/go-flutter-desktop/plugins/go-plugin-example/battery"
 )
 
 var options = []flutter.Option{
 	flutter.WindowInitialDimensions(200, 200),
 	flutter.PopBehavior(flutter.PopBehaviorClose), // on SystemNavigator.pop() closes the app
-	flutter.AddPlugin(&go_plugin_example.MyBatteryPlugin{}), // our plugin
+	flutter.AddPlugin(&battery.MyBatteryPlugin{}), // our plugin
 }
 
 ```
