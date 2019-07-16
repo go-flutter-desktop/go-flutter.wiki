@@ -1,3 +1,4 @@
+> The source code of this example is available in the [example](https://github.com/go-flutter-desktop/examples/tree/master/plugin_tutorial) repo.
 
 ## Implement a plugin
 
