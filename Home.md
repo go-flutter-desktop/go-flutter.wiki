@@ -2,6 +2,9 @@ This wiki is primarily aimed at engineers wanting further in-depth information a
 
 If you are new to go-flutter, then you will find more general information on the project, including samples, on our core repo [go-flutter-desktop/go-flutter](https://github.com/go-flutter-desktop/go-flutter#go-flutter---a-package-that-brings-flutter-to-the-desktop).
 
+**How does this project compare to the "official" flutter desktop?**
+[answered in #191](https://github.com/go-flutter-desktop/go-flutter/issues/191#issuecomment-511384007)
+
 ---
 
 The project is spited into 4 repertories:
