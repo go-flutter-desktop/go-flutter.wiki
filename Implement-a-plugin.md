@@ -42,11 +42,11 @@ void main() {
 #### Step 2: Add an platform-specific implementation using Golang
 
 The following code implementation the Golang platform channels.  
-The package name chosen is `go_plugin_example`, making the Plugin available by accessing
-`&go_plugin_example.MyBatteryPlugin{}`
+The package name chosen is `battery`, making the Plugin available by accessing
+`&battery.MyBatteryPlugin{}`
 ```go
 // File: main.go
-package go_plugin_example
+package battery
 
 import (
 	flutter "github.com/go-flutter-desktop/go-flutter"
@@ -136,7 +136,7 @@ package main
 import (
 	"github.com/go-flutter-desktop/go-flutter"
 	// url set in `go mod init 'url'`
-	  battery "github.com/go-flutter-desktop/plugins/go-plugin-example/battery"
+	  "github.com/go-flutter-desktop/plugins/go-plugin-example/battery"
 )
 
 var options = []flutter.Option{
