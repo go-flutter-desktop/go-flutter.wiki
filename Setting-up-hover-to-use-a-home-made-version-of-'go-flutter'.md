@@ -2,7 +2,8 @@
 If you want to work on the 'go-flutter' source code and try your change in a hover project, you must:
 
  - clone the 'go-flutter' repo.  
-   `git clone https://github.com/go-flutter-desktop/go-flutter`  
+   `git clone https://github.com/go-flutter-desktop/go-flutter` 
+   `cd go-flutter`   
    `pwd` => `/home/drakirus/lab/go/src/github.com/go-flutter-desktop/go-flutter` in my case.
 
  - On your 'hover' test project, you must tell the golang tool-chain to use the `/home/drakirus/lab/go/src/github.com/go-flutter-desktop/go-flutter` path instead of the latest release available in github.   
