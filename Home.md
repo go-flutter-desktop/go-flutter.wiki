@@ -23,3 +23,4 @@ The project is spited into 4 repertories:
   _(Same example as the [Official Android/iOS Flutter guide](https://flutter.dev/docs/development/platform-integration/platform-channels).)_
 - How to tweak the application window: [
 GLFW plugin example](https://github.com/go-flutter-desktop/go-flutter/wiki/GLFW-Plugin-example)
+- How to work on the go-flutter source code: [Home made version of 'go-flutter'](https://github.com/go-flutter-desktop/go-flutter/wiki/Setting-up-hover-to-use-a-home-made-version-of-'go-flutter')
