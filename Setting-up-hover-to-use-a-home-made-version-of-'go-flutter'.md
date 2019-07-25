@@ -2,7 +2,7 @@
 If you want to work on the 'go-flutter' source code and try your change in a hover project, you must:
 
  - clone the 'go-flutter' repo.  
-   `git clone https://github.com/go-flutter-desktop/go-flutter` 
+   `git clone https://github.com/go-flutter-desktop/go-flutter`  
    `cd go-flutter`   
    `pwd` => `/tmp/go-flutter` in my case.
 
