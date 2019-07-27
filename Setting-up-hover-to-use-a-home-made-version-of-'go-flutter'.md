@@ -6,7 +6,7 @@ If you want to work on the 'go-flutter' source code and try your change in a hov
    `cd go-flutter`   
    `pwd` => `/tmp/go-flutter` in my case.
 
- - On your 'hover' test project, you must tell the golang tool-chain to use the `/home/drakirus/lab/go/src/github.com/go-flutter-desktop/go-flutter` path instead of the latest release available in github.   
+ - On your 'hover' test project, you must tell the golang tool-chain to use the `/tmp/go-flutter` path instead of the latest release available in github.   
    Place the following [`replace`](https://github.com/golang/go/wiki/Modules#when-should-i-use-the-replace-directive) directive in  `go.mod`:
    ```
    replace github.com/go-flutter-desktop/go-flutter => /tmp/go-flutter
