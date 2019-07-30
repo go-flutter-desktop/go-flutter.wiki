@@ -52,3 +52,5 @@ When this option is set, the window decoration (title bar, close/maximize/.. but
 Wouldn't be natural to use the [`AppBar` widget](https://api.flutter.dev/flutter/material/AppBar-class.html) to move the window?  
 
 Well, it has been implemented has a example. If you launch [dragable_borderless](https://github.com/go-flutter-desktop/examples/tree/master/dragable_borderless), grab the `AppBar` and start dragging, the window will follow your cursor! 
+
+In order to implement this feature, a [GLFW Plugin](https://godoc.org/github.com/go-flutter-desktop/go-flutter#PluginGLFW) has been created, the plugin code source is available directly in [options.go](https://github.com/go-flutter-desktop/examples/blob/master/dragable_borderless/desktop/cmd/options.go), it is a good GLFW Plugin example.
