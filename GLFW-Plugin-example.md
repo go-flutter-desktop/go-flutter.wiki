@@ -46,11 +46,11 @@ func (p *WindowNotResizable) InitPluginGLFW(window *glfw.Window) error {
 ### Case study #2
 In this example, we answer the issue [#214](https://github.com/go-flutter-desktop/go-flutter/issues/214), _how to drag undecorated window_.
 
-go-flutter has multiples [option](https://github.com/go-flutter-desktop/go-flutter/wiki/Options), one of them been [`flutter.WindowMode(flutter.WindowModeBorderless)`](https://github.com/go-flutter-desktop/examples/blob/9c4926618e463d870f567e73c76abbdbe227afd5/draggable_borderless/desktop/cmd/options.go#L11).  
+go-flutter has multiples [option](https://github.com/go-flutter-desktop/go-flutter/wiki/Options), one of them been [`flutter.WindowMode(flutter.WindowModeBorderless)`](https://github.com/go-flutter-desktop/examples/blob/f6eddd4e0051944ab41b0a9e12d8a4a0d0af2fdd/draggable_borderless/desktop/cmd/options.go#L11).  
 When this option is set, the window decoration (title bar, close/maximize/.. buttons) isn't displayed, meaning the window can't be `dragged around`, `maximize`, `closed`,.. using 'classic' mouse interaction.  
 
 Wouldn't be natural to use the [`AppBar` widget](https://api.flutter.dev/flutter/material/AppBar-class.html) to move the window?  
 
-Well, it has been implemented has a example. If you launch [dragable_borderless](https://github.com/go-flutter-desktop/examples/tree/master/dragable_borderless), grab the `AppBar` and start dragging, the window will follow your cursor! 
+Well, it has been implemented has a example. If you launch [dragable_borderless](https://github.com/go-flutter-desktop/examples/tree/master/draggable_borderless), grab the `AppBar` and start dragging, the window will follow your cursor! 
 
 In order to implement this feature, a [GLFW Plugin](https://godoc.org/github.com/go-flutter-desktop/go-flutter#PluginGLFW) has been created, the plugin code source is available directly in [options.go](https://github.com/go-flutter-desktop/examples/blob/master/draggable_borderless/desktop/cmd/options.go), making this example a good  GLFW Plugin to start with.
