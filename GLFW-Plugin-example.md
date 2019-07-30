@@ -49,7 +49,7 @@ In this example, we answer the issue [#214](https://github.com/go-flutter-deskto
 go-flutter has multiples [option](https://github.com/go-flutter-desktop/go-flutter/wiki/Options), one of them been [`flutter.WindowMode(flutter.WindowModeBorderless)`](https://github.com/go-flutter-desktop/examples/blob/f6eddd4e0051944ab41b0a9e12d8a4a0d0af2fdd/draggable_borderless/desktop/cmd/options.go#L11).  
 When this option is set, the window decoration (title bar, close/maximize/.. buttons) isn't displayed, meaning the window can't be `dragged around`, `maximize`, `closed`,.. using 'classic' mouse interaction.  
 
-Wouldn't be natural to use the [`AppBar` widget](https://api.flutter.dev/flutter/material/AppBar-class.html) to move the window?  
+Wouldn't it be natural to use the [`AppBar` widget](https://api.flutter.dev/flutter/material/AppBar-class.html) to move the window?  
 
 Well, it has been implemented has a example. If you launch [dragable_borderless](https://github.com/go-flutter-desktop/examples/tree/master/draggable_borderless), grab the `AppBar` and start dragging, the window will follow your cursor! 
 
