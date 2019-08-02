@@ -223,7 +223,7 @@ if you wish to have a reply use [`InvokeMethodWithReply`](https://godoc.org/gith
 ```golang
 // Golang
 channel := plugin.NewMethodChannel(messenger, "samples/demo", plugin.StandardMethodCodec{})
-reply, err := channel.InvokeMethodWithReply("test", nil) // block goroutine until reply is avaiable
+reply, err := channel.InvokeMethodWithReply("test", nil) // blocks the goroutine until reply is avaiable
 // error handling..
 spew.Dump(reply) // prints 5 seconds later: (string) (len=21) "reply from dart: test"
 ```
