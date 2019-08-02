@@ -206,11 +206,13 @@ Using [`InvokeMethod`](https://godoc.org/github.com/go-flutter-desktop/go-flutte
 
 Example:
 ```golang
+// Golang
 channel := plugin.NewMethodChannel(messenger, "samples/demo", plugin.StandardMethodCodec{})
 err := p.channel.InvokeMethod("test", nil)
 // error handling..
 ```
 ```Dart
+// Dart
 const platform_channel = MethodChannel("samples/demo");
 platform_channel.setMethodCallHandler((MethodCall methodCall) async {
   print(methodCall.method); // prints: test
@@ -219,12 +221,14 @@ platform_channel.setMethodCallHandler((MethodCall methodCall) async {
 
 if you wish to have a reply use [`InvokeMethodWithReply`](https://godoc.org/github.com/go-flutter-desktop/go-flutter/plugin#MethodChannel.InvokeMethodWithReply), example:
 ```golang
+// Golang
 channel := plugin.NewMethodChannel(messenger, "samples/demo", plugin.StandardMethodCodec{})
 reply, err := channel.InvokeMethodWithReply("test", nil) // block goroutine until reply is avaiable
 // error handling..
 spew.Dump(reply) // prints 5 seconds later: (string) (len=21) "reply from dart: test"
 ```
 ```Dart
+// Dart
 const platform_channel = MethodChannel("samples/demo");
 platform_channel.setMethodCallHandler((MethodCall methodCall) async {
   print(methodCall.method); // prints: test
