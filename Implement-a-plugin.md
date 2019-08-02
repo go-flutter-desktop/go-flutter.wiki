@@ -196,3 +196,39 @@ We can now publish the platform-specific Go code as a remote Go module.
 ## Wanting more?
  - You can read existing implementations, [path_provider](https://github.com/go-flutter-desktop/plugins/blob/master/path_provider/plugin.go) is a good example.
  - For more informations, read the our docs about Plugin: [here](https://godoc.org/github.com/go-flutter-desktop/go-flutter#Plugin) and [here](https://godoc.org/github.com/go-flutter-desktop/go-flutter/plugin).
+
+## Call Dart from Golang
+
+The previous article explained how to expose a platform (Golang) service in your host app code and have it invoked from the Dart side.  
+The Flutter plugin API also support calling Dart handler from Golang. 
+
+Using [`InvokeMethod`](https://godoc.org/github.com/go-flutter-desktop/go-flutter/plugin#MethodChannel.InvokeMethod) on a MethodChannel triggers the corresponding Dart [`MethodCallHandler`](https://api.flutter.dev/flutter/services/MethodChannel/setMethodCallHandler.html).
+
+Example:
+```golang
+channel := plugin.NewMethodChannel(messenger, "samples/demo", plugin.StandardMethodCodec{})
+err := p.channel.InvokeMethod("test", nil)
+// error handling..
+```
+```Dart
+const platform_channel = MethodChannel("samples/demo");
+platform_channel.setMethodCallHandler((MethodCall methodCall) async {
+  print(methodCall.method); // prints: test
+});
+```
+
+if you wish to have a reply use [`InvokeMethodWithReply`](https://godoc.org/github.com/go-flutter-desktop/go-flutter/plugin#MethodChannel.InvokeMethodWithReply), example:
+```golang
+channel := plugin.NewMethodChannel(messenger, "samples/demo", plugin.StandardMethodCodec{})
+reply, err := channel.InvokeMethodWithReply("test", nil) // block goroutine until reply is avaiable
+// error handling..
+spew.Dump(reply) // prints 5 seconds later: (string) (len=21) "reply from dart: test"
+```
+```Dart
+const platform_channel = MethodChannel("samples/demo");
+platform_channel.setMethodCallHandler((MethodCall methodCall) async {
+  print(methodCall.method); // prints: test
+  await Future.delayed(Duration(seconds: 5));
+  return "reply from dart: " + methodCall.method;
+});
+```
