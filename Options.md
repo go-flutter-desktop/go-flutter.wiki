@@ -7,7 +7,7 @@ Here is a list of all the Option you can use:
 var options = []flutter.Option{
 	flutter.WindowInitialDimensions(800, 600),
 	flutter.WindowDimensionLimits(300, 300, 900, 900),
-	flutter.WindowInitialLocations(1000, 300),
+	flutter.WindowInitialLocation(1000, 300),
 	flutter.WindowMode(flutter.WindowModeBorderless),
 
 	// flutter.WindowIcon(iconProvider), // !overwritten by hover!
