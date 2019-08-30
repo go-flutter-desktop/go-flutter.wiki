@@ -3,7 +3,7 @@
 
 Here is a list of all the Option you can use:
 ```go
-// File ./desktop/cmd/options.go if using hover
+// File ./go/cmd/options.go if using hover
 var options = []flutter.Option{
 	flutter.WindowInitialDimensions(800, 600),
 	flutter.WindowDimensionLimits(300, 300, 900, 900),
