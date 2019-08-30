@@ -5,7 +5,7 @@ Some popular plugins are already implemented over at [github.com/go-flutter-desk
 If you have implemented a plugin that you would like to share, feel free to open a PR on the plugins repository!
 
 ### How to add plugins to your application
-To add plugin you need to use the [AddPlugin](https://godoc.org/github.com/go-flutter-desktop/go-flutter#AddPlugin) option. Using [hover](https://github.com/go-flutter-desktop/hover) the file to edit is `desktop/cmd/options.go`.  
+To add plugin you need to use the [AddPlugin](https://godoc.org/github.com/go-flutter-desktop/go-flutter#AddPlugin) option. Using [hover](https://github.com/go-flutter-desktop/hover) the file to edit is `go/cmd/options.go`.  
 
 Adding `path_provider` to your hover app:
 ```go
