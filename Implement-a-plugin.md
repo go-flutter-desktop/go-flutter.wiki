@@ -130,7 +130,7 @@ Assuming you are using `hover`, and you have initialized `hover` in your Flutter
 Our option.go file is looking like this:
 
 ```go
-// File: desktop/cmd/options.go
+// File: go/cmd/options.go
 package main
 
 import (
@@ -150,7 +150,7 @@ var options = []flutter.Option{
 #### Step 4: Reference your remote plugin as a local one
 
 To fetch the dependency, [hover](https://github.com/go-flutter-desktop/hover)
-uses the `go.mod` located under the `desktop/` directory of your Flutter project.  
+uses the `go.mod` located under the `go/` directory of your Flutter project.  
 Since there is no go module available at the [github.com/go-flutter-desktop/plugins/go-plugin-example/battery](github.com/go-flutter-desktop/plugins/go-plugin-example/battery) url.  
 Our build will fail.
 
@@ -161,10 +161,10 @@ go: error loading module requirements
 ```
 
 To test before publishing, we can use the [`replace`](https://github.com/golang/go/wiki/Modules#when-should-i-use-the-replace-directive)
-directive in `/desktop/go.mod`.  
+directive in `/go/go.mod`.  
 Our `go.mod` file now looks something like this:
 ```
-// File ./desktop/go.mod
+// File ./go/go.mod
 module github.com/go-flutter-desktop/examples/plugin_tutorial/desktop
 
 go 1.12
