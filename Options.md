@@ -17,7 +17,7 @@ var options = []flutter.Option{
 	flutter.OptionKeyboardLayout(flutter.KeyboardQwertyLayout),
 	flutter.OptionVMArguments([]string{"--disable-dart-asserts", "--disable-observatory"}), // release mode flag, !overwritten by hover!
 
-	flutter.PopBehavior(flutter.PopBehaviorClose), // on key escape closes the app
+	flutter.PopBehavior(flutter.PopBehaviorClose), // on SystemNavigator.pop closes the app
 }
 ```
 If you want more information on available Constants read the [goDoc](https://godoc.org/github.com/go-flutter-desktop/go-flutter#pkg-constants)
