@@ -56,6 +56,6 @@ Well, it has been implemented as a example. If you launch [draggable_borderless]
 In order to implement this feature, a [GLFW Plugin](https://godoc.org/github.com/go-flutter-desktop/go-flutter#PluginGLFW) has been created, the plugin code source is available directly in [options.go](https://github.com/go-flutter-desktop/examples/blob/master/draggable_borderless/go/cmd/options.go), making this example a good GLFW Plugin starting point.
 
 ### Note:
-Make sure to read the [GLFW documentation](https://www.glfw.org/docs/latest/group__window.html) to know witch functions are thread safe or not.
-If you happens to need a to call functions on the main thread, use [`MethodChannel.HandleFuncSync`](https://godoc.org/github.com/go-flutter-desktop/go-flutter/plugin#MethodChannel.HandleFuncSync), in your Golang handler.
+Make sure to read the [GLFW documentation](https://www.glfw.org/docs/latest/group__window.html) to know which functions are thread safe or not.  
+If you happens to need to call functions on the main thread, use [`MethodChannel.HandleFuncSync`](https://godoc.org/github.com/go-flutter-desktop/go-flutter/plugin#MethodChannel.HandleFuncSync), in your Golang handler (the example `draggable_borderless` does it).
 
