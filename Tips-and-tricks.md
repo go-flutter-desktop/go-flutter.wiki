@@ -1,7 +1,7 @@
 # Collection of tips and tricks found by go-flutter users
 
 ## 1. Windows console
-On the Windows OS the console keep showing and disappearing when using Dart [Process](https://api.dartlang.org/stable/2.4.1/dart-io/Process-class.html)?
+On the Windows OS, the console keep showing and disappearing when using Dart [Process](https://api.dartlang.org/stable/2.4.1/dart-io/Process-class.html)?
 
 Place the following `hide-cmd_windows.go` file into the `go/cmd/` directory: 
 ```go
@@ -22,3 +22,4 @@ func init() {
 	}
 }
 ```
+Found by [@Tokenyet](https://github.com/go-flutter-desktop/go-flutter/issues/156#issuecomment-527554137).  
