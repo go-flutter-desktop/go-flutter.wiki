@@ -1,6 +1,6 @@
-# Collection of tips and tricks found by go-flutter users
+## Collection of tips and tricks found by go-flutter users
 
-## 1. Windows console
+### 1. Windows console
 On the Windows OS, the console keep showing and disappearing when using Dart [Process](https://api.dartlang.org/stable/2.4.1/dart-io/Process-class.html)?
 
 Place the following `hide-cmd_windows.go` file into the `go/cmd/` directory: 
