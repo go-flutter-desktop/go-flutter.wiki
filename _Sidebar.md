@@ -1,8 +1,9 @@
 # Wiki
 - [Home](https://github.com/go-flutter-desktop/go-flutter/wiki)
-- [Manual compilation](https://github.com/go-flutter-desktop/go-flutter/wiki/Manual-install-and-usage)
+- [Tips and tricks](https://github.com/go-flutter-desktop/go-flutter/wiki/Tips-and-tricks)
 - [List of Options](https://github.com/go-flutter-desktop/go-flutter/wiki/Options)
 - [Work on 'go-flutter' code](https://github.com/go-flutter-desktop/go-flutter/wiki/Setting-up-hover-to-use-a-home-made-version-of-'go-flutter')
+- [Manual compilation](https://github.com/go-flutter-desktop/go-flutter/wiki/Manual-install-and-usage)
 ### Writing Plugins
 - [Plugin info](https://github.com/go-flutter-desktop/go-flutter/wiki/Plugin-info)
 - [Implement your Plugin](https://github.com/go-flutter-desktop/go-flutter/wiki/Implement-a-plugin)
