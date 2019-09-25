@@ -35,7 +35,7 @@ package main
 // the file window-size-based-on-resolution.go is used to set the initial
 // dimension of the window based on screen resolution.
 //
-// The following example sets the window to take all to available screen minus
+// The following example sets the window to take all to monitor screen minus
 // a border.
 
 import (
@@ -46,7 +46,7 @@ import (
 const windowBorder = 100
 
 func init() {
-	// Notice: Login in init() delays first frame!
+	// Notice: Code in init() delays first frame!
 
 	// Not best practice, you should let go-flutter make this call.
 	err := glfw.Init()
