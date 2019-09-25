@@ -66,3 +66,5 @@ func init() {
 	)
 }
 ```
+
+By @Drakirus, [#267](https://github.com/go-flutter-desktop/go-flutter/issues/267)
