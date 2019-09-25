@@ -25,3 +25,44 @@ func init() {
 }
 ```
 Found by [@Tokenyet](https://github.com/go-flutter-desktop/go-flutter/issues/156#issuecomment-527554137).  
+
+### 2. Set the initial window dimension based on screen resolution
+
+Place the following `window-size-based-on-resolution.go` file into the `go/cmd/` directory: 
+```go
+package main
+
+// the file window-size-based-on-resolution.go is used to set the initial
+// dimension of the window based on screen resolution.
+//
+// The following example sets the window to take all to available screen minus
+// a border.
+
+import (
+	flutter "github.com/go-flutter-desktop/go-flutter"
+	"github.com/go-gl/glfw/v3.2/glfw"
+)
+
+const windowBorder = 100
+
+func init() {
+	// Notice: Login in init() delays first frame!
+
+	// not the best practice, you should let go-flutter do this call.
+	err := glfw.Init()
+	if err != nil {
+		panic(err)
+	}
+
+	vidMoce := glfw.GetPrimaryMonitor().GetVideoMode()
+
+	options = append(options,
+		flutter.WindowInitialDimensions(
+			vidMoce.Width-windowBorder*2,
+			vidMoce.Height-windowBorder*2,
+		))
+	options = append(options,
+		flutter.WindowInitialLocation(windowBorder, windowBorder),
+	)
+}
+```
