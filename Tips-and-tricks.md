@@ -48,7 +48,7 @@ const windowBorder = 100
 func init() {
 	// Notice: Login in init() delays first frame!
 
-	// not the best practice, you should let go-flutter do this call.
+	// Not best practice, you should let go-flutter make this call.
 	err := glfw.Init()
 	if err != nil {
 		panic(err)
