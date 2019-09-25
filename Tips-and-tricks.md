@@ -35,8 +35,8 @@ package main
 // the file window-size-based-on-resolution.go is used to set the initial
 // dimension of the window based on screen resolution.
 //
-// The following example sets the window to take all to monitor screen minus
-// a border.
+// The following example sets the window to take all of the monitor screen
+// minus a border.
 
 import (
 	flutter "github.com/go-flutter-desktop/go-flutter"
