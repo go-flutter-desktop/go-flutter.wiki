@@ -1,5 +1,6 @@
 ## Collection of tips and tricks found by go-flutter users
 
+As more and more peoples use flutter on the desktop, a multitude of small features are requested. It's not very clear whether, or not some of those features should be incorporated into the **go-flutter** source code as a reminder of a list was created to keep track of those requests and potential solutions.  
 This list may be converted to go-flutter Option or plugins.
 
 ### 1. Windows console
