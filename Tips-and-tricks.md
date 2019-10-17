@@ -69,3 +69,35 @@ func init() {
 ```
 
 By @Drakirus, [#267](https://github.com/go-flutter-desktop/go-flutter/issues/267).
+
+
+### 3. Open the Virtual keyboard on text edit:
+
+Place the following `virtual_keyboard_linux.go` file into the `go/cmd/` directory: 
+```go
+package main
+
+// the file virtual_keyboard_linux.go is used to show the 'onboard'
+// vitrual keyboard upon text input.
+// LINUX only, variants (i.e.: *_windows.go) needs to be created.
+
+import (
+	"os/exec"
+	flutter "github.com/go-flutter-desktop/go-flutter"
+)
+
+var onBoard = exec.Command("onboard")
+
+func init() {
+	options = append(options,
+		flutter.VirtualKeyboardShow(func(){
+			err := onBoard.Start()
+			if err != nil {
+				return
+			}
+		}),
+	)
+}
+```
+
+By @Drakirus, [#274](https://github.com/go-flutter-desktop/go-flutter/issues/274).
