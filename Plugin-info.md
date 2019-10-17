@@ -1,10 +1,17 @@
 **go-flutter** exposes the flutter's [platform-channels](https://flutter.dev/docs/development/platform-integration/platform-channels) allowing you to write platform-specific code.  
-Plugins development is where this project shine, with the power of Golang we only have to write plugin once.
+Plugins development is where this project shine, with the power of Golang we only have to write plugin once for desktops.
 
 Some popular plugins are already implemented over at [github.com/go-flutter-desktop/plugins](https://github.com/go-flutter-desktop/plugins).
-If you have implemented a plugin that you would like to share, feel free to open a PR on the plugins repository!
+If you have implemented a [flutter/plugins](https://github.com/flutter/plugins) that you would like to share, feel free to open a PR on the plugins repository!
 
-### How to add plugins to your application
+### Add plugin to your application:
+#### Using hover
+Newly created go-flutter plugin implements a [`import.go.tmpl`](https://github.com/go-flutter-desktop/plugins/blob/master/path_provider/import.go.tmpl) file, used to register the plugin by running `hover plugins get`.  
+* To list available plugins, run: `hover plugins list`.
+* To import missing plugins, run: `hover plugins get`.
+* To delete unused plugins, run: `hover plugin tidy`. (`--purge` flag is available to delete all previously imported go-flutter plugin)
+
+#### By hand
 To add plugin you need to use the [AddPlugin](https://godoc.org/github.com/go-flutter-desktop/go-flutter#AddPlugin) option. Using [hover](https://github.com/go-flutter-desktop/hover) the file to edit is `go/cmd/options.go`.  
 
 Adding `path_provider` to your hover app:
