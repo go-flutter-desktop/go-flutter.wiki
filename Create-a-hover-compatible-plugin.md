@@ -87,4 +87,4 @@ VSC URL defined in `go/go.mod`.
 >    corresponding to the `version` number in the `pubspec.yaml` file.
 >    And 'go' the path from the root of your repo to the go.mod file.
 >    - For example, in the [sqflite](https://github.com/tekartik/sqflite/tree/ee93d7a03c76b8aa2de0a910037ab41e430d35e1)
->      plugin, the tag should be `sqflite/sqflite/go/1.1.7+2`.
+>      plugin, the tag should be `sqflite/go/1.1.7+2`.
