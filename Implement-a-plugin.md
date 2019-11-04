@@ -96,6 +96,12 @@ func handleGetBatteryLevel(arguments interface{}) (reply interface{}, err error)
 }
 ```
 
+<details>
+<summary> In case you aren't using a 
+<a href="https://github.com/go-flutter-desktop/go-flutter/wiki/Create-a-hover-compatible-plugin">hover compatible plugin</a>, <b>click here :point_down:</b> </summary>
+
+### If you are using a hover compatible plugin, the following steps are already automated for you. 
+
 Before adding this plugin to **go-flutter**, we need to setup few requirements:  
  - **go-flutter** uses [Go modules](https://github.com/golang/go/wiki/Modules).
      Make sure your go version is updated.
@@ -179,6 +185,7 @@ replace github.com/go-flutter-desktop/plugins/go-plugin-example/battery => ../go
 
 Go wont try to fetch MyBatteryPlugin at the [github.com/go-flutter-desktop/plugins/go-plugin-example/battery](github.com/go-flutter-desktop/plugins/go-plugin-example/battery) VCS url, instead it will use one located on your file filesystem.
 > The new import path from the replace directive is used without needing to update the import paths in the actual source code.
+</details>
 
 ```sh
 $ hover run
