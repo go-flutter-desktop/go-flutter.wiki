@@ -240,4 +240,4 @@ platform_channel.setMethodCallHandler((MethodCall methodCall) async {
 ## [`EventChannel`](https://api.flutter.dev/flutter/services/EventChannel-class.html)
 When the platform (Golang) needs to send data every time a particular event happens (e.g. wifi connection changes), 
 the EventChannel named channel can be used.  
-Example of a go-flutter plugin using the [EventChannel](https://godoc.org/github.com/go-flutter-desktop/go-flutter/plugin#EventChannel) is available in the [xbox_controller](https://github.com/go-flutter-desktop/examples/blob/b8a9be442a76728f578ebd8b302976d6268f40d3/xbox_controller/go-plugin-example/controller/main.go) example.
+Example of a go-flutter plugin using the [EventChannel](https://godoc.org/github.com/go-flutter-desktop/go-flutter/plugin#EventChannel) is available in the [xbox_controller](https://github.com/go-flutter-desktop/examples/tree/master/xbox_controller/go-plugin-example/controller) example.
