@@ -33,7 +33,9 @@ go.mod  go.sum  import.go.tmpl  plugin.go  README.md
 ```
 Each file have a specialized purpose:
  * `plugin.go` is where your platform plugin code lives.
- * `import.go.tmpl` is used by hover to import your plugin by using `hover plugins get`.
+ * `import.go.tmpl` is used by hover to import your plugin by using `hover plugins get`.  
+    > :warning: This file will be copied to the flutter project and is responsible for importing the plugin.  
+    > Plugin makers are encouraged to tweak them to their needs!
  * `go.mod` and `go.sum` are used by the golang tool-chain for versioning.  
     More information about 'go modules' is available on the [golang wiki](https://github.com/golang/go/wiki/Modules#modules).
 
