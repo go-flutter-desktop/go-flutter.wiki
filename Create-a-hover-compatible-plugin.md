@@ -63,7 +63,7 @@ Once generated, you can go to the `example` directory and run:
 
 Everything is working! You can go and modify the content of `lib/hello.dart` and `go/plugin.go`.
 
-> Note: multiples `hover plugins` command are available, [read more here](https://github.com/go-flutter-desktop/go-flutter/wiki/Plugin-info#add-plugin-to-your-application).
+> Note: multiples `hover plugins` commands are available, [read more here](https://github.com/go-flutter-desktop/go-flutter/wiki/Plugin-info#add-plugin-to-your-application).
 
 ### Publish your plugin
 Once you are happy with your plugin, you can deploy it as a hosted one.
