@@ -7,6 +7,7 @@
 ### Writing Plugins
 - [Plugin info](https://github.com/go-flutter-desktop/go-flutter/wiki/Plugin-info)
 - [Implement your Plugin](https://github.com/go-flutter-desktop/go-flutter/wiki/Implement-a-plugin)
+- [Hover and plugin initialization](https://github.com/go-flutter-desktop/go-flutter/wiki/Create-a-hover-compatible-plugin)
 - [GLFW plugin example](https://github.com/go-flutter-desktop/go-flutter/wiki/GLFW-Plugin-example)
 ### Deprecated API notes
 - [OptionWindowInitializer](https://github.com/go-flutter-desktop/go-flutter/wiki/OptionWindowInitializer-deprecated)
