@@ -6,12 +6,12 @@ Flutter uses a flexible system that allows you to call platform-specific APIs, m
 A great tutorial is available on [flutter.dev](https://flutter.dev/docs/development/platform-integration/platform-channels).
 
 ### Example: Calling platform-specific Golang code using platform channels.
-The following code demonstrates the matching Go implementation described in the official [Flutter platform-channels docs](https://flutter.dev/docs/development/platform-integration/platform-channels#example-calling-platform-specific-ios-and-android-code-using-platform-channels)  
+The following code demonstrates the matching Go implementation described in the official [Flutter platform-channels docs](https://flutter.dev/docs/development/platform-integration/platform-channels#example)  
 The goal is to retrieve the current battery level of the device via a single platform message, `getBatteryLevel`.
 
 
 #### Step 1: Create the Flutter platform client
-Matching step in the [official Flutter docs](https://flutter.dev/docs/development/platform-integration/platform-channels#step-2-create-the-flutter-platform-client)
+Matching step in the [official Flutter docs](https://flutter.dev/docs/development/platform-integration/platform-channels#example-client)
 
 We use a MethodChannel with a single platform method that returns the battery level.
 
@@ -95,6 +95,8 @@ func handleGetBatteryLevel(arguments interface{}) (reply interface{}, err error)
 	return batteryLevel, nil
 }
 ```
+
+---
 
 <details>
 <summary> In case you aren't using a 
@@ -186,6 +188,8 @@ replace github.com/go-flutter-desktop/plugins/go-plugin-example/battery => ../go
 Go wont try to fetch MyBatteryPlugin at the [github.com/go-flutter-desktop/plugins/go-plugin-example/battery](github.com/go-flutter-desktop/plugins/go-plugin-example/battery) VCS url, instead it will use one located on your file filesystem.
 > The new import path from the replace directive is used without needing to update the import paths in the actual source code.
 </details>
+
+---
 
 ```sh
 $ hover run
