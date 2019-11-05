@@ -12,7 +12,7 @@ Wouldn't it be natural to use the [`AppBar` widget](https://api.flutter.dev/flut
 
 Well, it has been implemented as a example. If you launch [draggable_borderless](https://github.com/go-flutter-desktop/examples/tree/master/draggable_borderless), grab the `AppBar` and start dragging, the window will follow your cursor! 
 
-In order to implement this feature, a [GLFW Plugin](https://godoc.org/github.com/go-flutter-desktop/go-flutter#PluginGLFW) has been created, the plugin code source is available directly in [options.go](https://github.com/go-flutter-desktop/examples/blob/master/draggable_borderless/go/cmd/options.go), making this example a good GLFW Plugin starting point.
+In order to implement this feature, a [GLFW Plugin](https://godoc.org/github.com/go-flutter-desktop/go-flutter#PluginGLFW) has been created, the plugin code source is directly available in [options.go](https://github.com/go-flutter-desktop/examples/blob/master/draggable_borderless/go/cmd/options.go), making this example a good GLFW Plugin starting point.
 
 ### Note:
 Make sure to read the [GLFW documentation](https://www.glfw.org/docs/latest/group__window.html) to know which functions are thread safe or not.  
