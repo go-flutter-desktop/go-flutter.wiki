@@ -11,8 +11,8 @@ Newly created go-flutter plugin implements a [`import.go.tmpl`](https://github.c
 * To import missing plugins, run: `hover plugins get`.
 * To delete unused plugins, run: `hover plugin tidy`. (`--purge` flag is available to delete all previously imported go-flutter plugin)
 
-#### By hand
-To add plugin you need to use the [AddPlugin](https://godoc.org/github.com/go-flutter-desktop/go-flutter#AddPlugin) option. Using [hover](https://github.com/go-flutter-desktop/hover) the file to edit is `go/cmd/options.go`.  
+#### Manual/direct import
+To add plugin you can use the [AddPlugin](https://godoc.org/github.com/go-flutter-desktop/go-flutter#AddPlugin) option. The file to edit is `go/cmd/options.go`.  
 
 Adding `path_provider` to your hover app:
 ```go
