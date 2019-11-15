@@ -38,6 +38,7 @@ Each file have a specialized purpose:
     > Plugin makers are encouraged to tweak this file to their needs!
  * `go.mod` and `go.sum` are used by the golang tool-chain for versioning.  
     More information about 'go modules' is available on the [golang wiki](https://github.com/golang/go/wiki/Modules#modules).
+ * The `dlib` folder is used for the plugins which use `CGO` dynamic libraries.
 
 ### Test the plugin
 
