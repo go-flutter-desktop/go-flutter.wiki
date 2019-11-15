@@ -7,10 +7,10 @@ In this tutorial will get the most simple platform plugin up and running using g
 > cd test_hover
 > hover init-plugin github.com/my-organization/test_hover
 > cd example
+> flutter build bundle
 > hover init
-> yes | hover run
 > hover plugins get
-> hover run
+> yes | hover run
 > ```
 
 After running `flutter create --org com.example --template=plugin hello`.  
