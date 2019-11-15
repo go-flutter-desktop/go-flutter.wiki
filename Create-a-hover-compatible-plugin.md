@@ -13,17 +13,17 @@ In this tutorial will get the most simple platform plugin up and running using g
 > yes | hover run
 > ```
 
-After running `flutter create --org com.example --template=plugin hello`.  
-You have a newly created flutter plugin project in the `hello/` folder with the specialized android/ios code related to the plugin.
+After running `flutter create --org com.example --template=plugin test_hover`.  
+You have a newly created flutter plugin project in the `test_hover/` folder with the specialized android/ios code related to the plugin.
 
 ### Initialize a go-flutter plugin
-To add support for go-flutter, you need to run `hover init-plugin github.com/my-organization/hello`.  
+To add support for go-flutter, you need to run `hover init-plugin github.com/my-organization/test_hover`.  
 The Github VCS URL is crucial, as this is where your plugin will be published and fetch by the golang tool-chain.
 
 Once initialized the directory of your plugin should look something like this:
 ```
 $ ls
-android  CHANGELOG.md  go  hello.iml  ios  lib  LICENSE  pubspec.yaml  README.md  test
+android  CHANGELOG.md  go  test_hover.iml  ios  lib  LICENSE  pubspec.yaml  README.md  test
 ```
 
 Under the go directory, you will find the following hover created files:
@@ -52,17 +52,17 @@ Once generated, you can test the plugin in the `example` directory:
    * hover support two types of plugin 'hosted' one and 'path' one declared respectively in `pubspec.yaml` as:
       ```yaml
       # hosted plugin
-      hello: ^M.m.p
+      test_hover: ^M.m.p
       ```
       and
       ```yaml
       # path plugin
-      test_pierre:
+      test_hover:
         path: ../
       ``` 
   * `hover run`, the application should display `"Running on: go-flutter vX.X.X"`.
 
-Everything is working! You can go and modify the content of `lib/hello.dart` and `go/plugin.go`.
+Everything is working! You can go and modify the content of `lib/test_hover.dart` and `go/plugin.go`.
 
 > Note: multiples `hover plugins` commands are available, [read more here](https://github.com/go-flutter-desktop/go-flutter/wiki/Plugin-info#add-plugin-to-your-application).
 
@@ -81,9 +81,9 @@ VSC URL defined in `go/go.mod`.
 > The rule of thumb to use golang module in the context of go-flutter is:
 >  - The VCS URL should always point to a directory containing a go.mod file.
 >    - For example, if your go.mod defines a module at the
->      'github.com/my-organization/hello/go' URL ('go' is appended by hover),
+>      'github.com/my-organization/test_hover/go' URL ('go' is appended by hover),
 >      then a go.mod file is expected to be found in
->      https://github.com/my-organization/hello/blob/master/go/go.mod
+>      https://github.com/my-organization/test_hover/blob/master/go/go.mod
 >  - The tag name of the git tag should be 'go/0.0.1' with '0.0.1' the string
 >    corresponding to the `version` number in the `pubspec.yaml` file.
 >    And 'go' the path from the root of your repo to the go.mod file.
