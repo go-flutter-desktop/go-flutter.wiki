@@ -68,7 +68,7 @@ func init() {
 }
 ```
 
-By @Drakirus, [#267](https://github.com/go-flutter-desktop/go-flutter/issues/267).
+By @pchampio, [#267](https://github.com/go-flutter-desktop/go-flutter/issues/267).
 
 
 ### 3. Open the Virtual keyboard on text edit:
@@ -100,7 +100,7 @@ func init() {
 }
 ```
 
-By @Drakirus, [#274](https://github.com/go-flutter-desktop/go-flutter/issues/274).
+By @pchampio, [#274](https://github.com/go-flutter-desktop/go-flutter/issues/274).
 
 
 ### 4. Darwin: How to build mac application and use it in low os:
@@ -116,3 +116,5 @@ package main
 // #cgo darwin CXXFLAGS: -mmacosx-version-min=10.13
 import "C"
 ```
+
+By @pchampio, [#310](https://github.com/go-flutter-desktop/go-flutter/issues/310)
