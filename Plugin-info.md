@@ -6,10 +6,10 @@ If you have implemented a [flutter/plugins](https://github.com/flutter/plugins) 
 
 ### Add plugin to your application:
 #### Using hover
-Newly created go-flutter plugin implements a [`import.go.tmpl`](https://github.com/go-flutter-desktop/plugins/blob/master/path_provider/import.go.tmpl) file, used to register the plugin by running `hover plugins get`.  
+Newly created go-flutter plugin implements a [`import.go.tmpl`](https://github.com/go-flutter-desktop/plugins/blob/master/path_provider/import.go.tmpl) file used to register the plugin when running `hover plugins get`.  
 * To list available plugins, run: `hover plugins list`.
 * To import missing plugins, run: `hover plugins get`.
-* To delete unused plugins, run: `hover plugin tidy`. (`--purge` flag is available to delete all previously imported go-flutter plugin)
+* To delete unused plugins, run: `hover plugin tidy`. (`--purge` flag is available to delete all plugins)
 
 #### Manual/direct import
 To add plugin you can use the [AddPlugin](https://godoc.org/github.com/go-flutter-desktop/go-flutter#AddPlugin) option. The file to edit is `go/cmd/options.go`.  
