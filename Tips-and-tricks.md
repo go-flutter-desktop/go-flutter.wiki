@@ -101,20 +101,3 @@ func init() {
 ```
 
 By @pchampio, [#274](https://github.com/go-flutter-desktop/go-flutter/issues/274).
-
-
-### 4. Darwin: How to build mac application and use it in low os:
-
-Place the following `compatibility_darwin.go` file into the `go/cmd/` directory: 
-```go
-package main
-
-// the file compatibility_darwin.go is used to set custom compile fags
- 
-// #cgo darwin CFLAGS: -mmacosx-version-min=10.13
-// #cgo darwin LDFLAGS: -mmacosx-version-min=10.13
-// #cgo darwin CXXFLAGS: -mmacosx-version-min=10.13
-import "C"
-```
-
-By @pchampio, [#310](https://github.com/go-flutter-desktop/go-flutter/issues/310)
