@@ -29,7 +29,7 @@ android  CHANGELOG.md  go  test_hover.iml  ios  lib  LICENSE  pubspec.yaml  READ
 Under the go directory, you will find the following hover created files:
 ```
 $ ls go
-go.mod  go.sum  import.go.tmpl  plugin.go  README.md
+dlib  go.mod  go.sum  import.go.tmpl  plugin.go  README.md
 ```
 Each file have a specialized purpose:
  * `plugin.go` is where your platform plugin code lives.
