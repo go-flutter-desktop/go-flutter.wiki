@@ -14,8 +14,7 @@ var options = []flutter.Option{
 	// flutter.AddPlugin(&PluginXX{}), // github.com/go-flutter-desktop/plugins
 
 	flutter.ForcePixelRatio(1.5), // Setting this option is not advised. 
-	flutter.OptionKeyboardLayout(flutter.KeyboardQwertyLayout),
-	flutter.OptionVMArguments([]string{"--disable-dart-asserts", "--disable-observatory"}), // release mode flag, !overwritten by hover!
+	flutter.AlwaysOnTop(true), // sets the application window to be always on top of other windows
 
 	flutter.PopBehavior(flutter.PopBehaviorClose), // on SystemNavigator.pop closes the app
 }
