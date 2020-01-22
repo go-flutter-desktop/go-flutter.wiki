@@ -9,12 +9,12 @@ var options = []flutter.Option{
 	flutter.WindowDimensionLimits(300, 300, 900, 900),
 	flutter.WindowInitialLocation(1000, 300),
 	flutter.WindowMode(flutter.WindowModeBorderless),
+	flutter.WindowAlwaysOnTop(true), // Always on top of other windows
 
 	// flutter.WindowIcon(iconProvider), // !overwritten by hover!
 	// flutter.AddPlugin(&PluginXX{}), // github.com/go-flutter-desktop/plugins
 
 	flutter.ForcePixelRatio(1.5), // Setting this option is not advised. 
-	flutter.AlwaysOnTop(true), // sets the application window to be always on top of other windows
 
 	flutter.PopBehavior(flutter.PopBehaviorClose), // on SystemNavigator.pop closes the app
 }
