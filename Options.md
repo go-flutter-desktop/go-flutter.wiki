@@ -17,6 +17,11 @@ var options = []flutter.Option{
 	flutter.ForcePixelRatio(1.5), // Setting this option is not advised. 
 
 	flutter.PopBehavior(flutter.PopBehaviorClose), // on SystemNavigator.pop closes the app
+
+	flutter.VirtualKeyboardShow(func(){}),
+	flutter.VirtualKeyboardHide(func(){}),
+
+	ScrollAmount(120.0), // number of pixels to scroll with the mouse wheel 
 }
 ```
 If you want more information on available Constants read the [goDoc](https://godoc.org/github.com/go-flutter-desktop/go-flutter#pkg-constants)
