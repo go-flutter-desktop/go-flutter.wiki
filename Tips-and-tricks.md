@@ -197,6 +197,14 @@ func getWindowModeFromJSON() flutter.Option {
 
 	return flutter.WindowMode(flutter.WindowModeDefault)
 }
+
+// then add the following in `go/cmd/option.go` 
+var options = []flutter.Option{
+	flutter.WindowInitialDimensions(800, 1280),
+	
+	flutter.AddPlugin(&windowPlugin{}),
+	getWindowModeFromJSON(),
+}
 ```
 
 Matching `dart` code:
